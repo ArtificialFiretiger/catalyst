@@ -1,0 +1,2347 @@
+{
+  "defaultUniverseId": "00000000-0000-4000-8000-000000000001",
+  "universes": {
+    "00000000-0000-4000-8000-000000000001": {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "name": "Genesis",
+      "description": "The origin universe with shared classic alchemy recipes and community discoveries.",
+      "createdBy": "Origin",
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "elements": [
+        {
+          "id": "primordial-water",
+          "name": "Water",
+          "emoji": "💧",
+          "category": "Primordial",
+          "lore": "Fluid foundation of rivers, oceans, and quiet rain.",
+          "depth": 0,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "primordial-fire",
+          "name": "Fire",
+          "emoji": "🔥",
+          "category": "Primordial",
+          "lore": "Restless spark of heat, light, and transformation.",
+          "depth": 0,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "primordial-earth",
+          "name": "Earth",
+          "emoji": "🌍",
+          "category": "Primordial",
+          "lore": "Solid bedrock of mountains, soil, and ancient stone.",
+          "depth": 0,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "primordial-wind",
+          "name": "Wind",
+          "emoji": "💨",
+          "category": "Primordial",
+          "lore": "Unseen current carrying seeds, storms, and whispers.",
+          "depth": 0,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-steam-1",
+          "name": "Steam",
+          "emoji": "♨️",
+          "category": "Energy",
+          "lore": "Vapor rising where flame meets tide.",
+          "depth": 1,
+          "parents": [
+            "Water",
+            "Fire"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-mud-2",
+          "name": "Mud",
+          "emoji": "🟤",
+          "category": "Matter",
+          "lore": "Soft earthen clay ready to be shaped.",
+          "depth": 1,
+          "parents": [
+            "Water",
+            "Earth"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-lava-3",
+          "name": "Lava",
+          "emoji": "🌋",
+          "category": "Energy",
+          "lore": "Molten stone flowing from the deep crust.",
+          "depth": 1,
+          "parents": [
+            "Fire",
+            "Earth"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-dust-4",
+          "name": "Dust",
+          "emoji": "🌫️",
+          "category": "Matter",
+          "lore": "Fine mineral motes drifting on dry air.",
+          "depth": 1,
+          "parents": [
+            "Wind",
+            "Earth"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-wave-5",
+          "name": "Wave",
+          "emoji": "🌊",
+          "category": "Nature",
+          "lore": "Rhythmic crest rolling across open water.",
+          "depth": 1,
+          "parents": [
+            "Water",
+            "Wind"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-smoke-6",
+          "name": "Smoke",
+          "emoji": "💨",
+          "category": "Matter",
+          "lore": "Dark ribbon trailing above dying embers.",
+          "depth": 1,
+          "parents": [
+            "Fire",
+            "Wind"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-lake-7",
+          "name": "Lake",
+          "emoji": "🏞️",
+          "category": "Nature",
+          "lore": "Still basin reflecting the sky above.",
+          "depth": 1,
+          "parents": [
+            "Water",
+            "Water"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-inferno-8",
+          "name": "Inferno",
+          "emoji": "🔥",
+          "category": "Energy",
+          "lore": "Roaring heat that consumes everything near.",
+          "depth": 1,
+          "parents": [
+            "Fire",
+            "Fire"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-mountain-9",
+          "name": "Mountain",
+          "emoji": "🏔️",
+          "category": "Nature",
+          "lore": "Stone peak pushed high above the clouds.",
+          "depth": 1,
+          "parents": [
+            "Earth",
+            "Earth"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-gale-10",
+          "name": "Gale",
+          "emoji": "🌬️",
+          "category": "Nature",
+          "lore": "Fierce gust bending trees and sails alike.",
+          "depth": 1,
+          "parents": [
+            "Wind",
+            "Wind"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-obsidian-11",
+          "name": "Obsidian",
+          "emoji": "🪨",
+          "category": "Matter",
+          "lore": "Volcanic glass cooled in a single instant.",
+          "depth": 2,
+          "parents": [
+            "Lava",
+            "Water"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-stone-12",
+          "name": "Stone",
+          "emoji": "🪨",
+          "category": "Matter",
+          "lore": "Hardened rock shaped by rushing air.",
+          "depth": 2,
+          "parents": [
+            "Lava",
+            "Wind"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-brick-13",
+          "name": "Brick",
+          "emoji": "🧱",
+          "category": "Civilization",
+          "lore": "Kiln-baked clay built to outlast centuries.",
+          "depth": 2,
+          "parents": [
+            "Mud",
+            "Fire"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-clay-14",
+          "name": "Clay",
+          "emoji": "🏺",
+          "category": "Matter",
+          "lore": "Sculptable earth awaiting a potter.",
+          "depth": 2,
+          "parents": [
+            "Mud",
+            "Wind"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-geyser-15",
+          "name": "Geyser",
+          "emoji": "⛲",
+          "category": "Nature",
+          "lore": "Pressurized spring erupting into the sky.",
+          "depth": 2,
+          "parents": [
+            "Steam",
+            "Earth"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-cloud-16",
+          "name": "Cloud",
+          "emoji": "☁️",
+          "category": "Nature",
+          "lore": "Drifting fleece of condensed sky moisture.",
+          "depth": 2,
+          "parents": [
+            "Steam",
+            "Wind"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-rain-17",
+          "name": "Rain",
+          "emoji": "🌧️",
+          "category": "Nature",
+          "lore": "Silver drops returning to thirsty soil.",
+          "depth": 3,
+          "parents": [
+            "Cloud",
+            "Water"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-lightning-18",
+          "name": "Lightning",
+          "emoji": "⚡",
+          "category": "Energy",
+          "lore": "Sudden arc splitting a darkened sky.",
+          "depth": 3,
+          "parents": [
+            "Cloud",
+            "Fire"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-plant-19",
+          "name": "Plant",
+          "emoji": "🌱",
+          "category": "Life",
+          "lore": "First green shoot reaching for sunlight.",
+          "depth": 4,
+          "parents": [
+            "Rain",
+            "Earth"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-tree-20",
+          "name": "Tree",
+          "emoji": "🌳",
+          "category": "Life",
+          "lore": "Deep-rooted spire of wood and leaves.",
+          "depth": 5,
+          "parents": [
+            "Plant",
+            "Water"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-forest-21",
+          "name": "Forest",
+          "emoji": "🌲",
+          "category": "Nature",
+          "lore": "Living canopy humming with hidden life.",
+          "depth": 5,
+          "parents": [
+            "Plant",
+            "Earth"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-ash-22",
+          "name": "Ash",
+          "emoji": "🩶",
+          "category": "Matter",
+          "lore": "Pale mineral memory left after the blaze.",
+          "depth": 5,
+          "parents": [
+            "Plant",
+            "Fire"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-seed-23",
+          "name": "Seed",
+          "emoji": "🌰",
+          "category": "Life",
+          "lore": "Tiny vessel carrying an entire forest.",
+          "depth": 5,
+          "parents": [
+            "Plant",
+            "Wind"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-sand-24",
+          "name": "Sand",
+          "emoji": "🏖️",
+          "category": "Matter",
+          "lore": "Countless grains worn smooth by time.",
+          "depth": 3,
+          "parents": [
+            "Stone",
+            "Wind"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-glass-25",
+          "name": "Glass",
+          "emoji": "🪟",
+          "category": "Matter",
+          "lore": "Transparent crystal born from white-hot sand.",
+          "depth": 4,
+          "parents": [
+            "Sand",
+            "Fire"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-beach-26",
+          "name": "Beach",
+          "emoji": "🏝️",
+          "category": "Nature",
+          "lore": "Warm shoreline kissed by steady tides.",
+          "depth": 4,
+          "parents": [
+            "Sand",
+            "Water"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-dune-27",
+          "name": "Dune",
+          "emoji": "🏜️",
+          "category": "Nature",
+          "lore": "Shifting crest sculpted by desert gales.",
+          "depth": 4,
+          "parents": [
+            "Sand",
+            "Wind"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-life-28",
+          "name": "Life",
+          "emoji": "🧬",
+          "category": "Life",
+          "lore": "Primordial spark awakening in warm seas.",
+          "depth": 4,
+          "parents": [
+            "Lightning",
+            "Water"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-human-29",
+          "name": "Human",
+          "emoji": "🧑",
+          "category": "Life",
+          "lore": "Curious maker of tools, stories, and cities.",
+          "depth": 5,
+          "parents": [
+            "Life",
+            "Earth"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-fish-30",
+          "name": "Fish",
+          "emoji": "🐟",
+          "category": "Life",
+          "lore": "Swift swimmer gliding through deep currents.",
+          "depth": 5,
+          "parents": [
+            "Life",
+            "Water"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-bird-31",
+          "name": "Bird",
+          "emoji": "🕊️",
+          "category": "Life",
+          "lore": "Feathered navigator of high thermals.",
+          "depth": 5,
+          "parents": [
+            "Life",
+            "Wind"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-tool-32",
+          "name": "Tool",
+          "emoji": "🔨",
+          "category": "Civilization",
+          "lore": "First shaped edge extending human hands.",
+          "depth": 6,
+          "parents": [
+            "Human",
+            "Stone"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-forge-33",
+          "name": "Forge",
+          "emoji": "⚒️",
+          "category": "Civilization",
+          "lore": "Glowing hearth where ore becomes alloy.",
+          "depth": 6,
+          "parents": [
+            "Human",
+            "Fire"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-house-34",
+          "name": "House",
+          "emoji": "🏠",
+          "category": "Civilization",
+          "lore": "Warm shelter against storm and night.",
+          "depth": 6,
+          "parents": [
+            "Human",
+            "Brick"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-village-35",
+          "name": "Village",
+          "emoji": "🏘️",
+          "category": "Civilization",
+          "lore": "Shared hearths gathered along a road.",
+          "depth": 7,
+          "parents": [
+            "House",
+            "House"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-city-36",
+          "name": "City",
+          "emoji": "🏙️",
+          "category": "Civilization",
+          "lore": "Bustling skyline of craft, trade, and ambition.",
+          "depth": 8,
+          "parents": [
+            "Village",
+            "Village"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-metal-37",
+          "name": "Metal",
+          "emoji": "⚙️",
+          "category": "Matter",
+          "lore": "Refined ore strong enough to hold an edge.",
+          "depth": 3,
+          "parents": [
+            "Stone",
+            "Fire"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-circuit-38",
+          "name": "Circuit",
+          "emoji": "🔌",
+          "category": "Tech",
+          "lore": "Guided path for swift electric thought.",
+          "depth": 4,
+          "parents": [
+            "Metal",
+            "Lightning"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-computer-39",
+          "name": "Computer",
+          "emoji": "💻",
+          "category": "Tech",
+          "lore": "Silicon logic illuminated behind glass.",
+          "depth": 5,
+          "parents": [
+            "Circuit",
+            "Glass"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-hourglass-40",
+          "name": "Hourglass",
+          "emoji": "⏳",
+          "category": "Concept",
+          "lore": "Falling grains measuring quiet moments.",
+          "depth": 5,
+          "parents": [
+            "Glass",
+            "Sand"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-time-41",
+          "name": "Time",
+          "emoji": "🕰️",
+          "category": "Concept",
+          "lore": "Unbroken river carrying every epoch forward.",
+          "depth": 6,
+          "parents": [
+            "Hourglass",
+            "Cosmos"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-snow-42",
+          "name": "Snow",
+          "emoji": "❄️",
+          "category": "Nature",
+          "lore": "Hexagonal frost drifting onto high peaks.",
+          "depth": 3,
+          "parents": [
+            "Cloud",
+            "Mountain"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-glacier-43",
+          "name": "Glacier",
+          "emoji": "🧊",
+          "category": "Nature",
+          "lore": "Ancient river of compressed blue ice.",
+          "depth": 4,
+          "parents": [
+            "Snow",
+            "Snow"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-sun-44",
+          "name": "Sun",
+          "emoji": "☀️",
+          "category": "Cosmos",
+          "lore": "Blazing star anchoring worlds in orbit.",
+          "depth": 2,
+          "parents": [
+            "Inferno",
+            "Sky"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-sky-45",
+          "name": "Sky",
+          "emoji": "🌤️",
+          "category": "Nature",
+          "lore": "Open expanse stretching past every horizon.",
+          "depth": 3,
+          "parents": [
+            "Wind",
+            "Cloud"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-moon-47",
+          "name": "Moon",
+          "emoji": "🌙",
+          "category": "Cosmos",
+          "lore": "Pale satellite pulling silent ocean tides.",
+          "depth": 4,
+          "parents": [
+            "Sky",
+            "Stone"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-eclipse-48",
+          "name": "Eclipse",
+          "emoji": "🌑",
+          "category": "Cosmos",
+          "lore": "Brief alignment turning noon into twilight.",
+          "depth": 5,
+          "parents": [
+            "Sun",
+            "Moon"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-star-49",
+          "name": "Star",
+          "emoji": "⭐",
+          "category": "Cosmos",
+          "lore": "Distant furnace shining across light-years.",
+          "depth": 4,
+          "parents": [
+            "Sky",
+            "Lightning"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-galaxy-50",
+          "name": "Galaxy",
+          "emoji": "🌌",
+          "category": "Cosmos",
+          "lore": "Spiral wheel of billions of suns.",
+          "depth": 5,
+          "parents": [
+            "Star",
+            "Star"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-cosmos-51",
+          "name": "Cosmos",
+          "emoji": "🪐",
+          "category": "Cosmos",
+          "lore": "All space, matter, and radiant expanse.",
+          "depth": 6,
+          "parents": [
+            "Galaxy",
+            "Galaxy"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-astronaut-52",
+          "name": "Astronaut",
+          "emoji": "🧑‍🚀",
+          "category": "Tech",
+          "lore": "Voyager stepping beyond Earth’s atmosphere.",
+          "depth": 6,
+          "parents": [
+            "Human",
+            "Star"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-airplane-53",
+          "name": "Airplane",
+          "emoji": "✈️",
+          "category": "Tech",
+          "lore": "Riveted wings riding stratospheric winds.",
+          "depth": 6,
+          "parents": [
+            "Metal",
+            "Bird"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-paper-54",
+          "name": "Paper",
+          "emoji": "📜",
+          "category": "Civilization",
+          "lore": "Pressed fibers holding memory in ink.",
+          "depth": 6,
+          "parents": [
+            "Human",
+            "Plant"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-book-55",
+          "name": "Book",
+          "emoji": "📖",
+          "category": "Civilization",
+          "lore": "Bound pages preserving ideas across ages.",
+          "depth": 7,
+          "parents": [
+            "Paper",
+            "Paper"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-knowledge-56",
+          "name": "Knowledge",
+          "emoji": "🧠",
+          "category": "Concept",
+          "lore": "Patterned insight linking cause and wonder.",
+          "depth": 8,
+          "parents": [
+            "Book",
+            "Lightning"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-phoenix-57",
+          "name": "Phoenix",
+          "emoji": "🐦‍🔥",
+          "category": "Myth",
+          "lore": "Immortal ember-wing reborn from ash.",
+          "depth": 6,
+          "parents": [
+            "Fire",
+            "Bird"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-mermaid-58",
+          "name": "Mermaid",
+          "emoji": "🧜‍♀️",
+          "category": "Myth",
+          "lore": "Mythic songstress of reef and deep trench.",
+          "depth": 6,
+          "parents": [
+            "Human",
+            "Fish"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-dragon-59",
+          "name": "Dragon",
+          "emoji": "🐉",
+          "category": "Myth",
+          "lore": "Winged sovereign breathing ancient flame.",
+          "depth": 1,
+          "parents": [
+            "Fire",
+            "Lizard"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-lizard-60",
+          "name": "Lizard",
+          "emoji": "🦎",
+          "category": "Life",
+          "lore": "Sun-warmed reptile darting across warm stone.",
+          "depth": 5,
+          "parents": [
+            "Life",
+            "Sand"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-philosophy-61",
+          "name": "Philosophy",
+          "emoji": "🦉",
+          "category": "Concept",
+          "lore": "Quiet inquiry into why anything exists.",
+          "depth": 9,
+          "parents": [
+            "Human",
+            "Knowledge"
+          ],
+          "isFirstDiscovery": false,
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveredBy": "Origin"
+        },
+        {
+          "id": "el-sunflower-65",
+          "name": "Sunflower",
+          "emoji": "☀️",
+          "category": "Cosmos",
+          "lore": "turning away from the sun for a few days, as resynchronization with the sun takes time.",
+          "depth": 3,
+          "parents": [
+            "Sun",
+            "Flower"
+          ],
+          "isFirstDiscovery": true,
+          "discoveredAt": "2026-12-01T16:02:18.822Z",
+          "discoveredBy": "Crafter"
+        },
+        {
+          "id": "el-doraemon-66",
+          "name": "Doraemon",
+          "emoji": "🤖",
+          "category": "Life",
+          "lore": "anime series Doraemon, created by Fujiko F.",
+          "depth": 1,
+          "parents": [
+            "Robot",
+            "Cat"
+          ],
+          "isFirstDiscovery": true,
+          "discoveredAt": "2026-12-01T16:02:19.092Z",
+          "discoveredBy": "Crafter"
+        }
+      ],
+      "recipes": {
+        "fire::water": {
+          "key": "fire::water",
+          "ingredientA": "Water",
+          "ingredientB": "Fire",
+          "result": {
+            "name": "Steam",
+            "emoji": "♨️",
+            "category": "Energy",
+            "lore": "Vapor rising where flame meets tide."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 1
+        },
+        "earth::water": {
+          "key": "earth::water",
+          "ingredientA": "Water",
+          "ingredientB": "Earth",
+          "result": {
+            "name": "Mud",
+            "emoji": "🟤",
+            "category": "Matter",
+            "lore": "Soft earthen clay ready to be shaped."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 2
+        },
+        "earth::fire": {
+          "key": "earth::fire",
+          "ingredientA": "Fire",
+          "ingredientB": "Earth",
+          "result": {
+            "name": "Lava",
+            "emoji": "🌋",
+            "category": "Energy",
+            "lore": "Molten stone flowing from the deep crust."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 3
+        },
+        "earth::wind": {
+          "key": "earth::wind",
+          "ingredientA": "Wind",
+          "ingredientB": "Earth",
+          "result": {
+            "name": "Dust",
+            "emoji": "🌫️",
+            "category": "Matter",
+            "lore": "Fine mineral motes drifting on dry air."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 4
+        },
+        "water::wind": {
+          "key": "water::wind",
+          "ingredientA": "Water",
+          "ingredientB": "Wind",
+          "result": {
+            "name": "Wave",
+            "emoji": "🌊",
+            "category": "Nature",
+            "lore": "Rhythmic crest rolling across open water."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 5
+        },
+        "fire::wind": {
+          "key": "fire::wind",
+          "ingredientA": "Fire",
+          "ingredientB": "Wind",
+          "result": {
+            "name": "Smoke",
+            "emoji": "💨",
+            "category": "Matter",
+            "lore": "Dark ribbon trailing above dying embers."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 6
+        },
+        "water::water": {
+          "key": "water::water",
+          "ingredientA": "Water",
+          "ingredientB": "Water",
+          "result": {
+            "name": "Lake",
+            "emoji": "🏞️",
+            "category": "Nature",
+            "lore": "Still basin reflecting the sky above."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 7
+        },
+        "fire::fire": {
+          "key": "fire::fire",
+          "ingredientA": "Fire",
+          "ingredientB": "Fire",
+          "result": {
+            "name": "Inferno",
+            "emoji": "🔥",
+            "category": "Energy",
+            "lore": "Roaring heat that consumes everything near."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 8
+        },
+        "earth::earth": {
+          "key": "earth::earth",
+          "ingredientA": "Earth",
+          "ingredientB": "Earth",
+          "result": {
+            "name": "Mountain",
+            "emoji": "🏔️",
+            "category": "Nature",
+            "lore": "Stone peak pushed high above the clouds."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 9
+        },
+        "wind::wind": {
+          "key": "wind::wind",
+          "ingredientA": "Wind",
+          "ingredientB": "Wind",
+          "result": {
+            "name": "Gale",
+            "emoji": "🌬️",
+            "category": "Nature",
+            "lore": "Fierce gust bending trees and sails alike."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 10
+        },
+        "lava::water": {
+          "key": "lava::water",
+          "ingredientA": "Lava",
+          "ingredientB": "Water",
+          "result": {
+            "name": "Obsidian",
+            "emoji": "🪨",
+            "category": "Matter",
+            "lore": "Volcanic glass cooled in a single instant."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 11
+        },
+        "lava::wind": {
+          "key": "lava::wind",
+          "ingredientA": "Lava",
+          "ingredientB": "Wind",
+          "result": {
+            "name": "Stone",
+            "emoji": "🪨",
+            "category": "Matter",
+            "lore": "Hardened rock shaped by rushing air."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 12
+        },
+        "fire::mud": {
+          "key": "fire::mud",
+          "ingredientA": "Mud",
+          "ingredientB": "Fire",
+          "result": {
+            "name": "Brick",
+            "emoji": "🧱",
+            "category": "Civilization",
+            "lore": "Kiln-baked clay built to outlast centuries."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 13
+        },
+        "mud::wind": {
+          "key": "mud::wind",
+          "ingredientA": "Mud",
+          "ingredientB": "Wind",
+          "result": {
+            "name": "Clay",
+            "emoji": "🏺",
+            "category": "Matter",
+            "lore": "Sculptable earth awaiting a potter."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 14
+        },
+        "earth::steam": {
+          "key": "earth::steam",
+          "ingredientA": "Steam",
+          "ingredientB": "Earth",
+          "result": {
+            "name": "Geyser",
+            "emoji": "⛲",
+            "category": "Nature",
+            "lore": "Pressurized spring erupting into the sky."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 15
+        },
+        "steam::wind": {
+          "key": "steam::wind",
+          "ingredientA": "Steam",
+          "ingredientB": "Wind",
+          "result": {
+            "name": "Cloud",
+            "emoji": "☁️",
+            "category": "Nature",
+            "lore": "Drifting fleece of condensed sky moisture."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 16
+        },
+        "cloud::water": {
+          "key": "cloud::water",
+          "ingredientA": "Cloud",
+          "ingredientB": "Water",
+          "result": {
+            "name": "Rain",
+            "emoji": "🌧️",
+            "category": "Nature",
+            "lore": "Silver drops returning to thirsty soil."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 17
+        },
+        "cloud::fire": {
+          "key": "cloud::fire",
+          "ingredientA": "Cloud",
+          "ingredientB": "Fire",
+          "result": {
+            "name": "Lightning",
+            "emoji": "⚡",
+            "category": "Energy",
+            "lore": "Sudden arc splitting a darkened sky."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 18
+        },
+        "earth::rain": {
+          "key": "earth::rain",
+          "ingredientA": "Rain",
+          "ingredientB": "Earth",
+          "result": {
+            "name": "Plant",
+            "emoji": "🌱",
+            "category": "Life",
+            "lore": "First green shoot reaching for sunlight."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 19
+        },
+        "plant::water": {
+          "key": "plant::water",
+          "ingredientA": "Plant",
+          "ingredientB": "Water",
+          "result": {
+            "name": "Tree",
+            "emoji": "🌳",
+            "category": "Life",
+            "lore": "Deep-rooted spire of wood and leaves."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 20
+        },
+        "earth::plant": {
+          "key": "earth::plant",
+          "ingredientA": "Plant",
+          "ingredientB": "Earth",
+          "result": {
+            "name": "Forest",
+            "emoji": "🌲",
+            "category": "Nature",
+            "lore": "Living canopy humming with hidden life."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 21
+        },
+        "fire::plant": {
+          "key": "fire::plant",
+          "ingredientA": "Plant",
+          "ingredientB": "Fire",
+          "result": {
+            "name": "Ash",
+            "emoji": "🩶",
+            "category": "Matter",
+            "lore": "Pale mineral memory left after the blaze."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 22
+        },
+        "plant::wind": {
+          "key": "plant::wind",
+          "ingredientA": "Plant",
+          "ingredientB": "Wind",
+          "result": {
+            "name": "Seed",
+            "emoji": "🌰",
+            "category": "Life",
+            "lore": "Tiny vessel carrying an entire forest."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 23
+        },
+        "stone::wind": {
+          "key": "stone::wind",
+          "ingredientA": "Stone",
+          "ingredientB": "Wind",
+          "result": {
+            "name": "Sand",
+            "emoji": "🏖️",
+            "category": "Matter",
+            "lore": "Countless grains worn smooth by time."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 24
+        },
+        "fire::sand": {
+          "key": "fire::sand",
+          "ingredientA": "Sand",
+          "ingredientB": "Fire",
+          "result": {
+            "name": "Glass",
+            "emoji": "🪟",
+            "category": "Matter",
+            "lore": "Transparent crystal born from white-hot sand."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 25
+        },
+        "sand::water": {
+          "key": "sand::water",
+          "ingredientA": "Sand",
+          "ingredientB": "Water",
+          "result": {
+            "name": "Beach",
+            "emoji": "🏝️",
+            "category": "Nature",
+            "lore": "Warm shoreline kissed by steady tides."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 26
+        },
+        "sand::wind": {
+          "key": "sand::wind",
+          "ingredientA": "Sand",
+          "ingredientB": "Wind",
+          "result": {
+            "name": "Dune",
+            "emoji": "🏜️",
+            "category": "Nature",
+            "lore": "Shifting crest sculpted by desert gales."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 27
+        },
+        "lightning::water": {
+          "key": "lightning::water",
+          "ingredientA": "Lightning",
+          "ingredientB": "Water",
+          "result": {
+            "name": "Life",
+            "emoji": "🧬",
+            "category": "Life",
+            "lore": "Primordial spark awakening in warm seas."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 28
+        },
+        "earth::life": {
+          "key": "earth::life",
+          "ingredientA": "Life",
+          "ingredientB": "Earth",
+          "result": {
+            "name": "Human",
+            "emoji": "🧑",
+            "category": "Life",
+            "lore": "Curious maker of tools, stories, and cities."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 29
+        },
+        "life::water": {
+          "key": "life::water",
+          "ingredientA": "Life",
+          "ingredientB": "Water",
+          "result": {
+            "name": "Fish",
+            "emoji": "🐟",
+            "category": "Life",
+            "lore": "Swift swimmer gliding through deep currents."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 30
+        },
+        "life::wind": {
+          "key": "life::wind",
+          "ingredientA": "Life",
+          "ingredientB": "Wind",
+          "result": {
+            "name": "Bird",
+            "emoji": "🕊️",
+            "category": "Life",
+            "lore": "Feathered navigator of high thermals."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 31
+        },
+        "human::stone": {
+          "key": "human::stone",
+          "ingredientA": "Human",
+          "ingredientB": "Stone",
+          "result": {
+            "name": "Tool",
+            "emoji": "🔨",
+            "category": "Civilization",
+            "lore": "First shaped edge extending human hands."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 32
+        },
+        "fire::human": {
+          "key": "fire::human",
+          "ingredientA": "Human",
+          "ingredientB": "Fire",
+          "result": {
+            "name": "Forge",
+            "emoji": "⚒️",
+            "category": "Civilization",
+            "lore": "Glowing hearth where ore becomes alloy."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 33
+        },
+        "brick::human": {
+          "key": "brick::human",
+          "ingredientA": "Human",
+          "ingredientB": "Brick",
+          "result": {
+            "name": "House",
+            "emoji": "🏠",
+            "category": "Civilization",
+            "lore": "Warm shelter against storm and night."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 34
+        },
+        "house::house": {
+          "key": "house::house",
+          "ingredientA": "House",
+          "ingredientB": "House",
+          "result": {
+            "name": "Village",
+            "emoji": "🏘️",
+            "category": "Civilization",
+            "lore": "Shared hearths gathered along a road."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 35
+        },
+        "village::village": {
+          "key": "village::village",
+          "ingredientA": "Village",
+          "ingredientB": "Village",
+          "result": {
+            "name": "City",
+            "emoji": "🏙️",
+            "category": "Civilization",
+            "lore": "Bustling skyline of craft, trade, and ambition."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 36
+        },
+        "fire::stone": {
+          "key": "fire::stone",
+          "ingredientA": "Stone",
+          "ingredientB": "Fire",
+          "result": {
+            "name": "Metal",
+            "emoji": "⚙️",
+            "category": "Matter",
+            "lore": "Refined ore strong enough to hold an edge."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 37
+        },
+        "lightning::metal": {
+          "key": "lightning::metal",
+          "ingredientA": "Metal",
+          "ingredientB": "Lightning",
+          "result": {
+            "name": "Circuit",
+            "emoji": "🔌",
+            "category": "Tech",
+            "lore": "Guided path for swift electric thought."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 38
+        },
+        "circuit::glass": {
+          "key": "circuit::glass",
+          "ingredientA": "Circuit",
+          "ingredientB": "Glass",
+          "result": {
+            "name": "Computer",
+            "emoji": "💻",
+            "category": "Tech",
+            "lore": "Silicon logic illuminated behind glass."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 39
+        },
+        "glass::sand": {
+          "key": "glass::sand",
+          "ingredientA": "Glass",
+          "ingredientB": "Sand",
+          "result": {
+            "name": "Hourglass",
+            "emoji": "⏳",
+            "category": "Concept",
+            "lore": "Falling grains measuring quiet moments."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 40
+        },
+        "cosmos::hourglass": {
+          "key": "cosmos::hourglass",
+          "ingredientA": "Hourglass",
+          "ingredientB": "Cosmos",
+          "result": {
+            "name": "Time",
+            "emoji": "🕰️",
+            "category": "Concept",
+            "lore": "Unbroken river carrying every epoch forward."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 41
+        },
+        "cloud::mountain": {
+          "key": "cloud::mountain",
+          "ingredientA": "Cloud",
+          "ingredientB": "Mountain",
+          "result": {
+            "name": "Snow",
+            "emoji": "❄️",
+            "category": "Nature",
+            "lore": "Hexagonal frost drifting onto high peaks."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 42
+        },
+        "snow::snow": {
+          "key": "snow::snow",
+          "ingredientA": "Snow",
+          "ingredientB": "Snow",
+          "result": {
+            "name": "Glacier",
+            "emoji": "🧊",
+            "category": "Nature",
+            "lore": "Ancient river of compressed blue ice."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 43
+        },
+        "inferno::sky": {
+          "key": "inferno::sky",
+          "ingredientA": "Inferno",
+          "ingredientB": "Sky",
+          "result": {
+            "name": "Sun",
+            "emoji": "☀️",
+            "category": "Cosmos",
+            "lore": "Blazing star anchoring worlds in orbit."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 44
+        },
+        "cloud::wind": {
+          "key": "cloud::wind",
+          "ingredientA": "Wind",
+          "ingredientB": "Cloud",
+          "result": {
+            "name": "Sky",
+            "emoji": "🌤️",
+            "category": "Nature",
+            "lore": "Open expanse stretching past every horizon."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 45
+        },
+        "fire::sky": {
+          "key": "fire::sky",
+          "ingredientA": "Sky",
+          "ingredientB": "Fire",
+          "result": {
+            "name": "Sun",
+            "emoji": "☀️",
+            "category": "Cosmos",
+            "lore": "Blazing star anchoring worlds in orbit."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 46
+        },
+        "sky::stone": {
+          "key": "sky::stone",
+          "ingredientA": "Sky",
+          "ingredientB": "Stone",
+          "result": {
+            "name": "Moon",
+            "emoji": "🌙",
+            "category": "Cosmos",
+            "lore": "Pale satellite pulling silent ocean tides."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 47
+        },
+        "moon::sun": {
+          "key": "moon::sun",
+          "ingredientA": "Sun",
+          "ingredientB": "Moon",
+          "result": {
+            "name": "Eclipse",
+            "emoji": "🌑",
+            "category": "Cosmos",
+            "lore": "Brief alignment turning noon into twilight."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 48
+        },
+        "lightning::sky": {
+          "key": "lightning::sky",
+          "ingredientA": "Sky",
+          "ingredientB": "Lightning",
+          "result": {
+            "name": "Star",
+            "emoji": "⭐",
+            "category": "Cosmos",
+            "lore": "Distant furnace shining across light-years."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 49
+        },
+        "star::star": {
+          "key": "star::star",
+          "ingredientA": "Star",
+          "ingredientB": "Star",
+          "result": {
+            "name": "Galaxy",
+            "emoji": "🌌",
+            "category": "Cosmos",
+            "lore": "Spiral wheel of billions of suns."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 50
+        },
+        "galaxy::galaxy": {
+          "key": "galaxy::galaxy",
+          "ingredientA": "Galaxy",
+          "ingredientB": "Galaxy",
+          "result": {
+            "name": "Cosmos",
+            "emoji": "🪐",
+            "category": "Cosmos",
+            "lore": "All space, matter, and radiant expanse."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 51
+        },
+        "human::star": {
+          "key": "human::star",
+          "ingredientA": "Human",
+          "ingredientB": "Star",
+          "result": {
+            "name": "Astronaut",
+            "emoji": "🧑‍🚀",
+            "category": "Tech",
+            "lore": "Voyager stepping beyond Earth’s atmosphere."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 52
+        },
+        "bird::metal": {
+          "key": "bird::metal",
+          "ingredientA": "Metal",
+          "ingredientB": "Bird",
+          "result": {
+            "name": "Airplane",
+            "emoji": "✈️",
+            "category": "Tech",
+            "lore": "Riveted wings riding stratospheric winds."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 53
+        },
+        "human::plant": {
+          "key": "human::plant",
+          "ingredientA": "Human",
+          "ingredientB": "Plant",
+          "result": {
+            "name": "Paper",
+            "emoji": "📜",
+            "category": "Civilization",
+            "lore": "Pressed fibers holding memory in ink."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 54
+        },
+        "paper::paper": {
+          "key": "paper::paper",
+          "ingredientA": "Paper",
+          "ingredientB": "Paper",
+          "result": {
+            "name": "Book",
+            "emoji": "📖",
+            "category": "Civilization",
+            "lore": "Bound pages preserving ideas across ages."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 55
+        },
+        "book::lightning": {
+          "key": "book::lightning",
+          "ingredientA": "Book",
+          "ingredientB": "Lightning",
+          "result": {
+            "name": "Knowledge",
+            "emoji": "🧠",
+            "category": "Concept",
+            "lore": "Patterned insight linking cause and wonder."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 56
+        },
+        "bird::fire": {
+          "key": "bird::fire",
+          "ingredientA": "Fire",
+          "ingredientB": "Bird",
+          "result": {
+            "name": "Phoenix",
+            "emoji": "🐦‍🔥",
+            "category": "Myth",
+            "lore": "Immortal ember-wing reborn from ash."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 57
+        },
+        "fish::human": {
+          "key": "fish::human",
+          "ingredientA": "Human",
+          "ingredientB": "Fish",
+          "result": {
+            "name": "Mermaid",
+            "emoji": "🧜‍♀️",
+            "category": "Myth",
+            "lore": "Mythic songstress of reef and deep trench."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 58
+        },
+        "fire::lizard": {
+          "key": "fire::lizard",
+          "ingredientA": "Fire",
+          "ingredientB": "Lizard",
+          "result": {
+            "name": "Dragon",
+            "emoji": "🐉",
+            "category": "Myth",
+            "lore": "Winged sovereign breathing ancient flame."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 59
+        },
+        "life::sand": {
+          "key": "life::sand",
+          "ingredientA": "Life",
+          "ingredientB": "Sand",
+          "result": {
+            "name": "Lizard",
+            "emoji": "🦎",
+            "category": "Life",
+            "lore": "Sun-warmed reptile darting across warm stone."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 60
+        },
+        "human::knowledge": {
+          "key": "human::knowledge",
+          "ingredientA": "Human",
+          "ingredientB": "Knowledge",
+          "result": {
+            "name": "Philosophy",
+            "emoji": "🦉",
+            "category": "Concept",
+            "lore": "Quiet inquiry into why anything exists."
+          },
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z",
+          "discoveryNumber": 61
+        },
+        "flower::sun": {
+          "key": "flower::sun",
+          "ingredientA": "Sun",
+          "ingredientB": "Flower",
+          "result": {
+            "name": "Sunflower",
+            "emoji": "☀️",
+            "category": "Cosmos",
+            "lore": "turning away from the sun for a few days, as resynchronization with the sun takes time."
+          },
+          "discoveredBy": "Crafter",
+          "discoveredAt": "2026-12-01T16:02:18.822Z",
+          "discoveryNumber": 65
+        },
+        "cat::robot": {
+          "key": "cat::robot",
+          "ingredientA": "Robot",
+          "ingredientB": "Cat",
+          "result": {
+            "name": "Doraemon",
+            "emoji": "🤖",
+            "category": "Life",
+            "lore": "anime series Doraemon, created by Fujiko F."
+          },
+          "discoveredBy": "Crafter",
+          "discoveredAt": "2026-12-01T16:02:19.092Z",
+          "discoveryNumber": 66
+        }
+      },
+      "discoveredElements": {
+        "water": {
+          "name": "Water",
+          "discoveryNumber": 1,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "fire": {
+          "name": "Fire",
+          "discoveryNumber": 2,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "earth": {
+          "name": "Earth",
+          "discoveryNumber": 3,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "wind": {
+          "name": "Wind",
+          "discoveryNumber": 4,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "steam": {
+          "name": "Steam",
+          "discoveryNumber": 5,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "mud": {
+          "name": "Mud",
+          "discoveryNumber": 6,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "lava": {
+          "name": "Lava",
+          "discoveryNumber": 7,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "dust": {
+          "name": "Dust",
+          "discoveryNumber": 8,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "wave": {
+          "name": "Wave",
+          "discoveryNumber": 9,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "smoke": {
+          "name": "Smoke",
+          "discoveryNumber": 10,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "lake": {
+          "name": "Lake",
+          "discoveryNumber": 11,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "inferno": {
+          "name": "Inferno",
+          "discoveryNumber": 12,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "mountain": {
+          "name": "Mountain",
+          "discoveryNumber": 13,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "gale": {
+          "name": "Gale",
+          "discoveryNumber": 14,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "obsidian": {
+          "name": "Obsidian",
+          "discoveryNumber": 15,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "stone": {
+          "name": "Stone",
+          "discoveryNumber": 16,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "brick": {
+          "name": "Brick",
+          "discoveryNumber": 17,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "clay": {
+          "name": "Clay",
+          "discoveryNumber": 18,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "geyser": {
+          "name": "Geyser",
+          "discoveryNumber": 19,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "cloud": {
+          "name": "Cloud",
+          "discoveryNumber": 20,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "rain": {
+          "name": "Rain",
+          "discoveryNumber": 21,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "lightning": {
+          "name": "Lightning",
+          "discoveryNumber": 22,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "plant": {
+          "name": "Plant",
+          "discoveryNumber": 23,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "tree": {
+          "name": "Tree",
+          "discoveryNumber": 24,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "forest": {
+          "name": "Forest",
+          "discoveryNumber": 25,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "ash": {
+          "name": "Ash",
+          "discoveryNumber": 26,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "seed": {
+          "name": "Seed",
+          "discoveryNumber": 27,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "sand": {
+          "name": "Sand",
+          "discoveryNumber": 28,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "glass": {
+          "name": "Glass",
+          "discoveryNumber": 29,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "beach": {
+          "name": "Beach",
+          "discoveryNumber": 30,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "dune": {
+          "name": "Dune",
+          "discoveryNumber": 31,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "life": {
+          "name": "Life",
+          "discoveryNumber": 32,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "human": {
+          "name": "Human",
+          "discoveryNumber": 33,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "fish": {
+          "name": "Fish",
+          "discoveryNumber": 34,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "bird": {
+          "name": "Bird",
+          "discoveryNumber": 35,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "tool": {
+          "name": "Tool",
+          "discoveryNumber": 36,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "forge": {
+          "name": "Forge",
+          "discoveryNumber": 37,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "house": {
+          "name": "House",
+          "discoveryNumber": 38,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "village": {
+          "name": "Village",
+          "discoveryNumber": 39,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "city": {
+          "name": "City",
+          "discoveryNumber": 40,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "metal": {
+          "name": "Metal",
+          "discoveryNumber": 41,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "circuit": {
+          "name": "Circuit",
+          "discoveryNumber": 42,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "computer": {
+          "name": "Computer",
+          "discoveryNumber": 43,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "hourglass": {
+          "name": "Hourglass",
+          "discoveryNumber": 44,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "time": {
+          "name": "Time",
+          "discoveryNumber": 45,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "snow": {
+          "name": "Snow",
+          "discoveryNumber": 46,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "glacier": {
+          "name": "Glacier",
+          "discoveryNumber": 47,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "sun": {
+          "name": "Sun",
+          "discoveryNumber": 48,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "sky": {
+          "name": "Sky",
+          "discoveryNumber": 49,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "moon": {
+          "name": "Moon",
+          "discoveryNumber": 50,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "eclipse": {
+          "name": "Eclipse",
+          "discoveryNumber": 51,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "star": {
+          "name": "Star",
+          "discoveryNumber": 52,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "galaxy": {
+          "name": "Galaxy",
+          "discoveryNumber": 53,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "cosmos": {
+          "name": "Cosmos",
+          "discoveryNumber": 54,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "astronaut": {
+          "name": "Astronaut",
+          "discoveryNumber": 55,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "airplane": {
+          "name": "Airplane",
+          "discoveryNumber": 56,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "paper": {
+          "name": "Paper",
+          "discoveryNumber": 57,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "book": {
+          "name": "Book",
+          "discoveryNumber": 58,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "knowledge": {
+          "name": "Knowledge",
+          "discoveryNumber": 59,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "phoenix": {
+          "name": "Phoenix",
+          "discoveryNumber": 60,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "mermaid": {
+          "name": "Mermaid",
+          "discoveryNumber": 61,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "dragon": {
+          "name": "Dragon",
+          "discoveryNumber": 62,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "lizard": {
+          "name": "Lizard",
+          "discoveryNumber": 63,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "philosophy": {
+          "name": "Philosophy",
+          "discoveryNumber": 64,
+          "discoveredBy": "Origin",
+          "discoveredAt": "2026-01-01T00:00:00.000Z"
+        },
+        "sunflower": {
+          "name": "Sunflower",
+          "discoveryNumber": 65,
+          "discoveredBy": "Crafter",
+          "discoveredAt": "2026-12-01T16:02:18.822Z"
+        },
+        "doraemon": {
+          "name": "Doraemon",
+          "discoveryNumber": 66,
+          "discoveredBy": "Crafter",
+          "discoveredAt": "2026-12-01T16:02:19.092Z"
+        }
+      },
+      "savedDiscoveries": [],
+      "communityShares": [
+        {
+          "id": "share-seed-1",
+          "elementName": "Phoenix",
+          "emoji": "🐦‍🔥",
+          "category": "Myth",
+          "title": "Ember-Wing Sovereign",
+          "note": "Forged by uniting open flame with a feathered traveler of the wind.",
+          "parents": [
+            "Fire",
+            "Bird"
+          ],
+          "crafterName": "AtelierMira",
+          "isFirstDiscovery": false,
+          "stars": 14,
+          "createdAt": "2026-11-29T18:20:00.000Z"
+        },
+        {
+          "id": "share-seed-2",
+          "elementName": "Obsidian",
+          "emoji": "🪨",
+          "category": "Matter",
+          "title": "Quenched Volcanic Glass",
+          "note": "Cool molten earth instantly in fresh water for razor-sharp dark glass.",
+          "parents": [
+            "Lava",
+            "Water"
+          ],
+          "crafterName": "SorenCraft",
+          "isFirstDiscovery": false,
+          "stars": 9,
+          "createdAt": "2026-11-29T21:05:00.000Z"
+        },
+        {
+          "id": "share-seed-3",
+          "elementName": "Eclipse",
+          "emoji": "🌑",
+          "category": "Cosmos",
+          "title": "Twilight Alignment",
+          "note": "Bring Sun and Moon together on the workbench to cast noon into shadow.",
+          "parents": [
+            "Sun",
+            "Moon"
+          ],
+          "crafterName": "LyraVance",
+          "isFirstDiscovery": false,
+          "stars": 19,
+          "createdAt": "2026-11-30T04:12:00.000Z"
+        }
+      ],
+      "recentGlobalDiscoveries": [
+        {
+          "id": "global-8d3cdd06-65f8-4f97-953c-425f6f104b21",
+          "elementName": "Doraemon",
+          "emoji": "🤖",
+          "category": "Life",
+          "parents": [
+            "Robot",
+            "Cat"
+          ],
+          "crafterName": "Crafter",
+          "discoveryNumber": 66,
+          "discoveredAt": "2026-12-01T16:02:19.092Z"
+        },
+        {
+          "id": "global-99dfdf97-a7a4-4f7b-89ed-b872509ed877",
+          "elementName": "Sunflower",
+          "emoji": "☀️",
+          "category": "Cosmos",
+          "parents": [
+            "Sun",
+            "Flower"
+          ],
+          "crafterName": "Crafter",
+          "discoveryNumber": 65,
+          "discoveredAt": "2026-12-01T16:02:18.822Z"
+        }
+      ],
+      "nextDiscoveryNumber": 67
+    }
+  },
+  "sessions": {}
+}

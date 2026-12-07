@@ -1,0 +1,6 @@
+{
+  "name": "Catalyst",
+  "description": "An infinite element crafting game where players combine discoveries and share creations with the community in real time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

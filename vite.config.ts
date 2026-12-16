@@ -6,7 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/3dglade/',
+    base: '/catalyst/',
     plugins: [
       react(),
       tailwindcss(),
